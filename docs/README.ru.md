@@ -1,4 +1,4 @@
-# Tuning Fork
+# ![Tuning Fork — One standard. Every project.](../assets/banner.svg)
 
 [English](../README.md) · **Русский** · [Español](README.es.md) · [简体中文](README.zh-CN.md)
 

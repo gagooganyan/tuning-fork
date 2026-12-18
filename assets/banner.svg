@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="name description">
+  <title id="name">Tuning Fork</title>
+  <desc id="description">One standard. Every project.</desc>
+  <rect width="1280" height="320" rx="26" fill="#FAD331"/>
+  <g transform="translate(53 49) scale(1.73)">
+    <g transform="rotate(29 64 64)">
+      <circle cx="64" cy="64" r="56" fill="#151515"/>
+      <path d="M39 6V58a25 25 0 0 0 50 0V6M64 83v44" fill="none" stroke="#FAD331" stroke-width="13"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#151515">
+    <text x="301" y="170" font-weight="700" textLength="492" lengthAdjust="spacingAndGlyphs" font-size="94" letter-spacing="-4">Tuning Fork</text>
+    <text x="305" y="231" font-size="34" letter-spacing="-.15">One standard. Every project.</text>
+  </g>
+  <defs><clipPath id="frame"><rect width="1280" height="320" rx="26"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+  <g transform="rotate(29 1090 160)" stroke="#151515" stroke-width="3.5" stroke-linecap="round">
+    <path d="M875 61.5v197.1"/>
+    <path d="M886 58.1v203.8"/>
+    <path d="M897 58.8v202.3"/>
+    <path d="M908 63.0v194.0"/>
+    <path d="M919 69.7v180.7"/>
+    <path d="M930 77.5v165.0"/>
+    <path d="M941 85.1v149.8"/>
+    <path d="M952 91.0v137.9"/>
+    <path d="M963 94.1v131.7"/>
+    <path d="M974 93.4v133.1"/>
+    <path d="M985 88.4v143.2"/>
+    <path d="M996 79.0v162.1"/>
+    <path d="M1007 65.5v188.9"/>
+    <path d="M1018 49.0v222.1"/>
+    <path d="M1029 30.5v259.0"/>
+    <path d="M1040 11.6v296.8"/>
+    <path d="M1051 -6.2v332.4"/>
+    <path d="M1062 -21.4v362.8"/>
+    <path d="M1073 -32.6v385.2"/>
+    <path d="M1084 -38.9v397.7"/>
+    <path d="M1095 -39.6v399.3"/>
+    <path d="M1106 -34.9v389.7"/>
+    <path d="M1117 -24.9v369.9"/>
+    <path d="M1128 -10.8v341.5"/>
+    <path d="M1139 6.4v307.1"/>
+    <path d="M1150 25.2v269.7"/>
+    <path d="M1161 43.9v232.2"/>
+    <path d="M1172 61.1v197.9"/>
+    <path d="M1183 75.4v169.2"/>
+    <path d="M1194 86.0v148.1"/>
+    <path d="M1205 92.2v135.6"/>
+    <path d="M1216 94.0v132.0"/>
+    <path d="M1227 91.9v136.3"/>
+    <path d="M1238 86.6v146.9"/>
+    <path d="M1249 79.3v161.4"/>
+    <path d="M1260 71.4v177.2"/>
+    <path d="M1271 64.3v191.4"/>
+    <path d="M1282 59.3v201.3"/>
+    <path d="M1293 57.6v204.8"/>
+    <path d="M1304 59.9v200.3"/>
+    <path d="M1315 66.4v187.3"/>
+    <path d="M1326 76.9v166.1"/>
+    <path d="M1337 90.9v138.1"/>
+    <path d="M1348 107.3v105.4"/>
+    <path d="M1359 124.7v70.6"/>
+    <path d="M1370 141.6v36.8"/>
+    <path d="M1381 156.5v7.0"/>
+    <path d="M1392 167.9v-15.8"/>
+    <path d="M1403 174.8v-29.5"/>
+    <path d="M1414 176.3v-32.6"/>
+    <path d="M1425 172.3v-24.6"/>
+  </g>
+  </g>
+</svg>

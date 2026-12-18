@@ -1,6 +1,4 @@
-# Tuning Fork
-
-**One standard. Every project.**
+# ![Tuning Fork — One standard. Every project.](assets/banner.svg)
 
 **English** · [Русский](docs/README.ru.md) · [Español](docs/README.es.md) · [简体中文](docs/README.zh-CN.md)
 
@@ -55,4 +53,4 @@ The skill works with the specifications and approvals you already have. Its guid
 
 To upgrade, compare the installed directory against the new release. Save any local edits before replacing it. To uninstall, remove only the installed `tuning-fork` directory and any rule you added yourself.
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [Brand assets](assets/README.md)
