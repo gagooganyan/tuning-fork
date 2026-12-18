@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tuning Fork"
+  short_description: "Plan changes by risk and verify the outcome"
+  default_prompt: "Use $tuning-fork to assess the risks of this change, work within scope and verify the outcome."

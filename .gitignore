@@ -1,0 +1,13 @@
+node_modules/
+coverage/
+dist/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+*.tmp
+*.key
+*.pem
+*.p12
+*.zip
