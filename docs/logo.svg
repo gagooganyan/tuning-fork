@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 160 160" role="img" aria-labelledby="name">
+  <title id="name">Tuning Fork — Cut</title>
+  <rect width="160" height="160" rx="33" fill="#FAD331"/>
+  <g transform="translate(16 16)" color="#151515"><g transform="rotate(29 64 64)"><circle cx="64" cy="64" r="56" fill="currentColor"/><path d="M39 6V58a25 25 0 0 0 50 0V6M64 83v44" fill="none" stroke="#FAD331" stroke-width="13"/></g></g>
+</svg>

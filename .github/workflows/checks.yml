@@ -24,8 +24,9 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
-      - name: Verify the skill and CLI
+      - name: Verify the skill, CLI and website
         run: >-
           node --test --experimental-test-coverage --test-coverage-lines=80
           --test-coverage-include="scripts/*.mjs"
           --test-coverage-include="skills/tuning-fork/scripts/*.mjs"
+          --test-coverage-include="docs/site.js"

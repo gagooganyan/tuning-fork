@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuning Fork — A review skill for coding agents</title>
+  <meta name="description" content="Give your coding agent a repeatable way to review changes, flag risks and show which checks actually ran.">
+  <link rel="canonical" href="https://gagooganyan.github.io/tuning-fork/">
+  <link rel="alternate" hreflang="en" href="https://gagooganyan.github.io/tuning-fork/">
+  <link rel="alternate" hreflang="ru" href="https://gagooganyan.github.io/tuning-fork/ru.html">
+  <meta property="og:title" content="Tuning Fork — A review skill for coding agents">
+  <meta property="og:description" content="Give your coding agent a repeatable way to review changes, flag risks and show which checks actually ran.">
+  <meta property="og:image" content="https://gagooganyan.github.io/tuning-fork/social-preview.png">
+  <meta property="og:url" content="https://gagooganyan.github.io/tuning-fork/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./"><img src="logo.svg" width="38" height="38" alt="">Tuning Fork</a>
+    <nav>
+      <a class="wide" href="#results">Experiment</a>
+      <a href="ru.html" lang="ru">Русский</a>
+      <a href="https://github.com/gagooganyan/tuning-fork">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero wrap">
+      <div>
+        <h1>One standard.<br>Every project.</h1>
+        <p>Give your coding agent a repeatable way to review changes, flag risks and show which checks actually ran.</p>
+        <div class="actions">
+          <a class="cta" href="#start">Install for Codex ↓</a>
+          <a href="#demo">Watch demo <span aria-hidden="true">▶</span></a>
+        </div>
+      </div>
+      <img class="dial" src="dial.svg" alt="" width="700" height="440">
+    </div>
+    <section class="dark" id="start">
+      <div class="wrap">
+        <h2>Try it in your project</h2>
+        <p>Run this in the project root. Check for an existing copy first.</p>
+        <div class="snippet"><code id="install">npx skills@1.11.0 add gagooganyan/tuning-fork --skill tuning-fork --agent codex --copy</code>
+          <button hidden data-copy="install" data-success="Copied" data-fallback="Select and copy the text manually.">Copy</button></div>
+        <span class="status" id="install-status" role="status"></span>
+        <p class="note">The external <a href="https://skills.sh/docs/faq">Skills CLI</a> downloads the current skill into <code>.agents/skills/</code> and writes <code>skills-lock.json</code>. It collects anonymous install counts by default. <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/agents.md">Install manually</a> to skip the CLI.</p>
+        <p>Open a fresh Codex session and send this read-only request.</p>
+        <div class="snippet"><code id="prompt">Use $tuning-fork to review the last change. What could break? Show the evidence and flag any checks you skipped. Do not edit files.</code>
+          <button hidden data-copy="prompt" data-success="Copied" data-fallback="Select and copy the text manually.">Copy</button></div>
+        <span class="status" id="prompt-status" role="status"></span>
+        <p class="note">Look for the skill read in the activity log.</p>
+        <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/agents.md">Manual setup and activation ↗</a>
+        <p class="clients">Codex · Claude Code · GitHub Copilot · Cursor · Gemini CLI · OpenCode</p>
+      </div>
+    </section>
+    <section class="split wrap" id="demo">
+      <div>
+        <h2>One click, two orders?</h2>
+        <p>The server saved an order. The reply never reached the customer. What should the agent check before recommending a retry?</p>
+        <p>In a test, reuse the original request key. Send two retries at once, then let the first reply arrive late. Check for one order and one fulfillment.</p>
+        <a href="https://github.com/gagooganyan/tuning-fork/blob/main/skills/tuning-fork/SKILL.md">Read the skill ↗</a>
+      </div>
+      <video controls playsinline preload="none" poster="poster.jpg" aria-label="Silent walkthrough of the order example in English" width="1280" height="720" src="tuning-fork.mp4"></video>
+    </section>
+    <section class="split wrap" id="results">
+      <div>
+        <h2>What changed?</h2>
+        <p>Four Codex sessions answered the same three questions. All saw the same project rules. Two also read the skill.</p>
+        <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/results.md">See the prompts, answers and scoring ↗</a>
+      </div>
+      <div>
+        <p>All four caught the missing file and questioned the deployment claim. Only one session explicitly proposed checking the late reply. It had read the skill.</p>
+        <p>The skill sessions gave longer answers. This small exercise measured checklist coverage. Its effect on real defects remains unknown.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="https://github.com/gagooganyan/tuning-fork/blob/main/LICENSE">Tuning Fork · MIT</a>
+    <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/README.es.md" lang="es">Español</a>
+    <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/README.zh-CN.md" lang="zh-CN">简体中文</a>
+    <a href="https://github.com/gagooganyan/tuning-fork/issues">Give feedback ↗</a>
+  </footer>
+</body>
+</html>

@@ -6,6 +6,18 @@ Tuning Fork 是一项面向编程智能体的技能。它帮助智能体说明�
 
 ## 安装到项目中
 
+[网站和演示](https://gagooganyan.github.io/tuning-fork/) · [对比实验](results.md)
+
+使用 Codex 时，请先检查是否已有副本，然后在项目根目录运行以下命令。
+
+```sh
+npx skills@1.11.0 add gagooganyan/tuning-fork --skill tuning-fork --agent codex --copy
+```
+
+命令中的版本号指的是第三方 [Skills CLI](https://skills.sh/docs/faq)。它会从 GitHub 下载最新版技能并写入 `skills-lock.json`。请新建 Codex 会话，尝试下方的示例。
+
+### 另一种方式 · 从发布包安装
+
 1. 下载并解压 [v0.1.0 版本](https://github.com/gagooganyan/tuning-fork/releases/tag/v0.1.0)，在解压后的根目录打开终端。
 2. 安装脚本需要 Node.js 24.2 或更高版本，无需安装 npm 依赖包。将 `../my-project` 替换为现有项目的仓库根目录路径。
 3. 第一条命令会预览 Codex 的安装计划。确认目标路径后，再运行第二条命令。
@@ -19,7 +31,7 @@ node scripts/install.mjs --agent codex --target ../my-project
 
 **手动安装到 Codex。** 将整个 `skills/tuning-fork` 文件夹复制到项目的 `.agents/skills/` 目录下，确保主文件位于 `.agents/skills/tuning-fork/SKILL.md`。
 
-**更新。** 安装脚本不会覆盖本地修改过的文件。如果文件内容不同，请先比较版本再更新。
+**更新。** 安装脚本 `scripts/install.mjs` 不会覆盖本地修改过的文件。如果文件内容不同，请先比较版本再更新。
 
 ## 第一次使用
 

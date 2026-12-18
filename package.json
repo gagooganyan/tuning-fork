@@ -8,6 +8,6 @@
     "node": ">=24.2.0"
   },
   "scripts": {
-    "test": "node --test --experimental-test-coverage --test-coverage-lines=80 --test-coverage-include=\"scripts/*.mjs\" --test-coverage-include=\"skills/tuning-fork/scripts/*.mjs\""
+    "test": "node --test --experimental-test-coverage --test-coverage-lines=80 --test-coverage-include=\"scripts/*.mjs\" --test-coverage-include=\"skills/tuning-fork/scripts/*.mjs\" --test-coverage-include=\"docs/site.js\""
   }
 }

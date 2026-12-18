@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuning Fork — Стандарт разработки для ИИ-агентов</title>
+  <meta name="description" content="Tuning Fork помогает ИИ-агенту проверить изменения, найти риски и показать, какие проверки он действительно выполнил.">
+  <link rel="canonical" href="https://gagooganyan.github.io/tuning-fork/ru.html">
+  <link rel="alternate" hreflang="en" href="https://gagooganyan.github.io/tuning-fork/">
+  <link rel="alternate" hreflang="ru" href="https://gagooganyan.github.io/tuning-fork/ru.html">
+  <meta property="og:title" content="Tuning Fork — Стандарт разработки для ИИ-агентов">
+  <meta property="og:description" content="Tuning Fork помогает ИИ-агенту проверить изменения, найти риски и показать, какие проверки он действительно выполнил.">
+  <meta property="og:image" content="https://gagooganyan.github.io/tuning-fork/social-preview.png">
+  <meta property="og:url" content="https://gagooganyan.github.io/tuning-fork/ru.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="ru.html"><img src="logo.svg" width="38" height="38" alt="">Tuning Fork</a>
+    <nav>
+      <a class="wide" href="#results">Эксперимент</a>
+      <a href="./" lang="en">English</a>
+      <a href="https://github.com/gagooganyan/tuning-fork">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero wrap">
+      <div>
+        <h1>Один стандарт<br>для всех<br>проектов.</h1>
+        <p>Tuning Fork помогает ИИ-агенту проверить изменения, найти риски и показать, какие проверки он действительно выполнил.</p>
+        <div class="actions">
+          <a class="cta" href="#start">Установка для Codex ↓</a>
+          <a href="#demo">Смотреть демо <span aria-hidden="true">▶</span></a>
+        </div>
+      </div>
+      <img class="dial" src="dial.svg" alt="" width="700" height="440">
+    </div>
+    <section class="dark" id="start">
+      <div class="wrap">
+        <h2>Попробуйте в своём проекте</h2>
+        <p>Запустите команду в корне проекта. Сначала проверьте, нет ли там копии навыка.</p>
+        <div class="snippet"><code id="install">npx skills@1.11.0 add gagooganyan/tuning-fork --skill tuning-fork --agent codex --copy</code>
+          <button hidden data-copy="install" data-success="Скопировано" data-fallback="Выделите и скопируйте текст вручную.">Копировать</button></div>
+        <span class="status" id="install-status" role="status"></span>
+        <p class="note">Сторонняя утилита <a href="https://skills.sh/docs/faq">Skills</a> загружает текущую версию в <code>.agents/skills/</code> и создаёт <code>skills-lock.json</code>. По умолчанию она анонимно учитывает установки. Можно <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/agents.md">установить навык вручную</a>.</p>
+        <p>Откройте новую сессию Codex и отправьте запрос на проверку без правок.</p>
+        <div class="snippet"><code id="prompt">Используй $tuning-fork для проверки последнего изменения. Что может сломаться? Покажи доказательства и укажи пропущенные проверки. Файлы не меняй.</code>
+          <button hidden data-copy="prompt" data-success="Скопировано" data-fallback="Выделите и скопируйте текст вручную.">Копировать</button></div>
+        <span class="status" id="prompt-status" role="status"></span>
+        <p class="note">Проверьте в журнале действий, что агент прочитал навык.</p>
+        <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/agents.md">Ручная установка и запуск ↗</a>
+        <p class="clients">Codex · Claude Code · GitHub Copilot · Cursor · Gemini CLI · OpenCode</p>
+      </div>
+    </section>
+    <section class="split wrap" id="demo">
+      <div>
+        <h2>Один клик, два заказа?</h2>
+        <p>Сервер сохранил заказ. Покупатель не получил ответ. Что должен проверить агент, прежде чем предложить повторную отправку?</p>
+        <p>В тесте отправьте два запроса одновременно с исходным ключом. Затем доставьте запоздавший ответ. Убедитесь, что заказ создан и передан в работу только один раз.</p>
+        <a href="https://github.com/gagooganyan/tuning-fork/blob/main/skills/tuning-fork/SKILL.md">Читать правила навыка ↗</a>
+      </div>
+      <video controls playsinline preload="none" poster="poster.jpg" aria-label="Пример проверки заказа на английском языке без звука" width="1280" height="720" src="tuning-fork.mp4"></video>
+    </section>
+    <section class="split wrap" id="results">
+      <div>
+        <h2>Что изменилось?</h2>
+        <p>Четыре сессии Codex ответили на три одинаковых вопроса. Все видели общие правила. Две дополнительно прочитали навык.</p>
+        <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/results.md">Ответы и методика ↗</a>
+      </div>
+      <div>
+        <p>Все четыре заметили пропущенный файл и усомнились в том, что обновление уже доступно пользователям. Лишь одна сессия предложила проверить поздний ответ. Она читала навык.</p>
+        <p>Ответы с навыком были длиннее. Мы оценивали полноту ответов. Влияние на число реальных ошибок пока неизвестно.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="https://github.com/gagooganyan/tuning-fork/blob/main/LICENSE">Tuning Fork · MIT</a>
+    <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/README.es.md" lang="es">Español</a>
+    <a href="https://github.com/gagooganyan/tuning-fork/blob/main/docs/README.zh-CN.md" lang="zh-CN">简体中文</a>
+    <a href="https://github.com/gagooganyan/tuning-fork/issues">Оставить отзыв ↗</a>
+  </footer>
+</body>
+</html>

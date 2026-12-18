@@ -11,6 +11,18 @@ Consider a checkout that times out. A retry might place a second order. Tuning F
 
 ## Try it in a project
 
+[Website and demo](https://gagooganyan.github.io/tuning-fork/) · [Comparison](docs/results.md)
+
+For Codex, run this from your project root after checking for an existing copy.
+
+```sh
+npx skills@1.11.0 add gagooganyan/tuning-fork --skill tuning-fork --agent codex --copy
+```
+
+This pins the external [Skills CLI](https://skills.sh/docs/faq). It fetches the current skill from GitHub and writes `skills-lock.json`. Open a fresh Codex session and try the prompt below.
+
+### Alternative · Install from the release
+
 Download and extract the [release](https://github.com/gagooganyan/tuning-fork/releases/tag/v0.1.0). From the extracted folder, use Node.js 24.2+ to preview the install, then run it. Replace `../my-project` with the root of your trusted project.
 
 ```sh
@@ -47,7 +59,7 @@ The skill works with the specifications and approvals you already have. Its guid
 
 ## What runs on your machine
 
-- The installer has no npm dependencies or network calls. It writes one skill directory and any missing parent directories. It leaves project instructions alone. The target defaults to the current directory. Identical installations are safe to repeat. If files differ, it stops.
+- The bundled `scripts/install.mjs` installer has no npm dependencies or network calls. It writes one skill directory and any missing parent directories. It leaves project instructions alone. The target defaults to the current directory. Identical installations are safe to repeat. If files differ, it stops.
 - The optional [Git helper](skills/tuning-fork/scripts/git-state.mjs) summarizes working tree changes locally using Node.js 24.2+ and Git 2.45+. Run it only in trusted repositories. A clean working tree cannot prove a successful build or a remote push.
 - The agent decides how to apply the guidance under its own permissions. Installation does not start a background audit. Use CI and repository permissions for mandatory checks.
 

@@ -6,6 +6,18 @@ Tuning Fork es una habilidad para agentes de programación. Ayuda al agente a vi
 
 ## Instalación en un proyecto
 
+[Sitio web y demo](https://gagooganyan.github.io/tuning-fork/) · [Comparación](results.md)
+
+Para Codex, comprueba si ya existe una copia y ejecuta este comando desde la raíz de tu proyecto.
+
+```sh
+npx skills@1.11.0 add gagooganyan/tuning-fork --skill tuning-fork --agent codex --copy
+```
+
+La versión indicada corresponde a la [CLI externa de Skills](https://skills.sh/docs/faq). Descarga la versión actual de la habilidad desde GitHub y escribe `skills-lock.json`. Abre una nueva sesión de Codex y prueba el ejemplo de abajo.
+
+### Alternativa · Instalar desde el archivo
+
 1. Descarga y descomprime la [versión v0.1.0](https://github.com/gagooganyan/tuning-fork/releases/tag/v0.1.0). Abre una terminal en la raíz de la carpeta extraída.
 2. El instalador requiere Node.js 24.2 o posterior. No hace falta instalar paquetes de npm. Sustituye `../my-project` por la ruta a la raíz de un repositorio existente.
 3. El primer comando muestra qué se instalaría para Codex. Comprueba la ruta de destino antes de ejecutar el segundo.
@@ -19,7 +31,7 @@ Para usar otro agente, sustituye `codex` por `claude`, `copilot`, `cursor`, `gem
 
 **Instalación manual para Codex.** Copia la carpeta `skills/tuning-fork` completa al directorio `.agents/skills/` del proyecto. Comprueba que el archivo principal quede en `.agents/skills/tuning-fork/SKILL.md`.
 
-**Actualización.** El instalador no sobrescribe archivos con cambios locales. Si las versiones difieren, compáralas antes de reemplazar los archivos.
+**Actualización.** El instalador `scripts/install.mjs` no sobrescribe archivos con cambios locales. Si las versiones difieren, compáralas antes de reemplazar los archivos.
 
 ## Primera consulta
 

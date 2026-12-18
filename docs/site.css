@@ -1,0 +1,78 @@
+* { box-sizing: border-box }
+:root { --ink: #151515; --paper: #faf9f2; --yellow: #fad331; --rule: #bfbbb1 }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 18px/1.48 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+.wrap { width: min(86%, 1216px); margin-inline: auto }
+a { color: inherit; text-underline-offset: .26em; font-weight: 600 }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid #377ef6; outline-offset: 5px }
+header, footer, nav, .brand, .actions, .snippet { display: flex; align-items: center }
+header, .snippet { justify-content: space-between }
+header { padding: 22px 0; border-bottom: 1px solid var(--rule) }
+nav, footer, .actions { gap: clamp(20px, 3vw, 44px); font-size: 16px }
+.brand { gap: 12px; font-size: 23px; font-weight: 700; letter-spacing: -.05em }
+header a, footer a, .actions a { text-decoration: none }
+header a:hover, footer a:hover, .actions a:hover { text-decoration: underline }
+.hero, .split { display: grid; align-items: center; grid-template-columns: 1fr 1fr }
+.hero { padding: clamp(64px, 7.6vw, 123px) 0 }
+.hero > div { position: relative; z-index: 1 }
+.dial { width: 113%; height: auto; margin-right: -13% }
+h1, h2 { margin: 0; font-weight: 700; line-height: 1; text-wrap: balance }
+h1 { font-size: clamp(46px, 6.55vw, 93px); letter-spacing: -.077em }
+:lang(ru) h1 { font-size: clamp(42px, 5.85vw, 83px); letter-spacing: -.06em }
+.hero p { max-width: 24em; font-size: clamp(19px, 1.65vw, 24px); margin: 28px 0 34px; letter-spacing: -.022em }
+.actions { flex-wrap: wrap; gap: 20px 30px }
+.actions span { font-size: 12px; margin-left: .4em }
+.cta, button { background: var(--yellow); color: var(--ink); border: none; border-radius: 6px; font-weight: 700 }
+.cta { padding: 15px 22px }
+.actions .cta:hover, button:hover { text-decoration: none; background: #ffe478 }
+section { padding: clamp(54px, 6vw, 92px) 0 }
+h2 { font-size: clamp(35px, 3.8vw, 56px); letter-spacing: -.055em; line-height: 1.08 }
+p { margin: 22px 0 }
+.dark { background: var(--ink); color: var(--paper) }
+.dark .wrap { max-width: 1040px }
+.dark a { color: var(--yellow) }
+.snippet { background: #262625; border: 1px solid #504f49; border-radius: 8px; padding: 18px 22px; gap: 20px }
+code { font: 16px/1.55 Consolas, Menlo, monospace; user-select: all; min-width: 0 }
+button { flex: none; white-space: nowrap; font: 700 15px/1.3 Arial, sans-serif; padding: 12px 18px; cursor: pointer }
+.status { display: block; color: var(--yellow); font-size: 15px; margin-top: 8px }
+.note, .clients { color: #cecdc7; font-size: 16px; margin: 10px 0 36px }
+.clients { margin-bottom: 0 }
+.split { gap: 7%; grid-template-columns: 43fr 50fr; border-bottom: 1px solid var(--rule) }
+.split p:first-child { margin-top: 0 }
+.split p:last-child { margin-bottom: 0 }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: var(--ink); border-radius: 8px }
+footer { padding: 36px 0 54px; flex-wrap: wrap }
+footer a:first-child { margin-right: auto }
+@media (max-width: 890px) {
+  .wrap { width: 90% }
+  .dial { width: 107%; margin-right: -7% }
+  .split { grid-template-columns: 1fr; gap: 32px }
+  .hero p { padding-right: 10px }
+  .actions { gap: 16px; font-size: 15px }
+  .cta { padding: 14px }
+}
+@media (max-width: 740px) {
+  .wide { display: none }
+  header { padding-block: 16px }
+  .brand { font-size: 19px; gap: 8px }
+  .brand img { width: 30px; height: 30px }
+  nav, footer { font-size: 14px; gap: 14px }
+  .hero { display: flex; flex-direction: column; align-items: start; padding: 46px 0 34px; gap: 34px }
+  h1 { font-size: clamp(40px, 12.8vw, 76px) }
+  :lang(ru) h1 { font-size: clamp(36px, 11vw, 70px) }
+  .hero p { padding: 0; margin: 20px 0 24px }
+  .dial { width: min(100%, 400px); margin: 0 auto }
+  .snippet { align-items: start; flex-direction: column; padding: 16px; gap: 12px }
+  code { font-size: 15px }
+  footer a:first-child { flex-basis: 100% }
+}
+@media (max-width: 360px) {
+  nav { gap: 9px; font-size: 13px }
+  .actions { font-size: 14px }
+}
